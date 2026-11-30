@@ -1,0 +1,41 @@
+HOW TO RUN RIAAS ON A MAC
+=========================
+
+You need:
+- A Mac with an Apple chip (M1, M2, M3 or M4). Intel Macs are not supported.
+- Internet for the first run.
+- About 8 GB of free disk space.
+
+STEPS
+1. Unzip RIAAS-mac.zip (double-click it). Move the RIAAS folder anywhere you like,
+   for example into Documents.
+
+2. Open the RIAAS folder and double-click "Start RIAAS.command".
+
+   If macOS says it "cannot be opened" or "cannot verify the developer":
+   - Click Done (or OK).
+   - Open System Settings > Privacy & Security.
+   - Scroll down and click "Open Anyway" next to "Start RIAAS.command".
+   - Enter your password if asked, then click "Open Anyway" again.
+   (On older macOS you can instead right-click the file > Open > Open.)
+
+3. A Terminal window opens and sets everything up.
+   - The FIRST run installs the tools and the AI model. It takes 10-20 minutes.
+   - It may ask for your Mac password (to install Homebrew). Typing shows nothing; that is normal.
+
+4. When it says "RIAAS is running", the website opens in your browser:
+   http://127.0.0.1:5173
+
+5. Keep the Terminal window open while you use RIAAS.
+   To stop: press Ctrl+C in that window, or close the window.
+
+NEXT TIME
+Just double-click "Start RIAAS.command" again. It starts in under a minute.
+
+TRY IT
+On the Ingest page, click Browse Files and pick demo/Northwind_AML_Policy.pdf,
+then click Run ingestion. Then look at Requirements, Actions and Ask.
+
+PROBLEMS
+If you see a red "Problem:" message, take a screenshot of the Terminal window
+and send it to the person who shared RIAAS with you.
